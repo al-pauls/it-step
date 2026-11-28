@@ -4,7 +4,7 @@ from common import color
 from common import pg
 
 
-screen = pg.init_screen((640, 480), "Прямоугольник", color.GREEN)
+screen = pg.init_screen((750, 750), "Контур прямоугольника", color.GREEN)
 while True:
     for event in pygame.event.get():
         if event.type == QUIT:
