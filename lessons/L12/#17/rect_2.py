@@ -10,5 +10,5 @@ while True:
         if event.type == QUIT:
             pygame.quit()
             sys.exit()
-    pygame.draw.rect(screen, color.BLUE, (300, 250,40,80), 4)
+    pygame.draw.rect(screen, color.BLUE,(300,250,40,80))
     pygame.display.update()
