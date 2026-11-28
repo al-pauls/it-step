@@ -1,4 +1,5 @@
-import pygame, sys, color
+import pygame, sys
+from common import color
 from pygame.locals import *
 pygame.init()
 screen = pygame.display.set_mode((640, 480))
