@@ -29,3 +29,6 @@ htmlcov/
 *.swp
 .DS_Store
 .ipynb_checkpoints
+
+# Игнорируем черновики, начинающиеся с _
+_*.py
