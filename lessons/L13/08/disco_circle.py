@@ -15,3 +15,4 @@ while True:
     COLOR = (random.randint(0,255),random.randint(0,255),random.randint(0,255))
     pygame.draw.circle(screen, COLOR, (300, 200), 100)
     pygame.display.update()
+    timer.tick(1)
