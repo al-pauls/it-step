@@ -27,8 +27,8 @@ your_dog.roll()
 input()
 
 his_dog = Dog("Бобик", 10)
-print("Его собаку зовут ",his_dog.name)
-print("Его собаке ",his_dog" лет.")
-his_dog.sit(self.name, "сейчас сидит.")
-his_dog.roll(self.name, "перекатывается!")
+print("Его собаку зовут ", his_dog.name)
+print("Его собаке ", his_dog.age, " лет.")
+his_dog.sit()
+his_dog.roll()
  
