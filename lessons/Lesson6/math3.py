@@ -1,8 +1,0 @@
-print("Введи число: ")
-Number1 = float (input())
-print ("Введи ещё одно число: ")
-Number2 = float (input())
-print ( Number1 + Number2)
-print (Number1 / Number2)
-print (Number1 - Number2)
-print (Number1 * Number2)
