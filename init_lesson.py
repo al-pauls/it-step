@@ -18,9 +18,9 @@ from pygame.locals import *
         if not os.path.exists(full_path):
             os.makedirs(full_path)
 
-        file_path = os.path.join(full_path, "_.py")
-        with open(file_path, "w", encoding="utf-8") as f:
-            f.write(file_content)
+        # file_path = os.path.join(full_path, "_.py")
+        # with open(file_path, "w", encoding="utf-8") as f:
+        #     f.write(file_content)
 
     # Создаем папку dz и папки для домашних заданий (если dz_tasks > 0)
     if dz_tasks > 0:
@@ -45,7 +45,7 @@ from pygame.locals import *
 lesson_num = input("Введите номер урока (например, 10): ").strip()
 
 if lesson_num:
-    folder_name = f"L{lesson_num}"
+    folder_name = f"Lesson{lesson_num}"
 
     tasks_input = input(
         "Сколько заданий на уроке? (Enter для 20 по умолчанию): "
