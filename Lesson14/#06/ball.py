@@ -25,3 +25,20 @@ input()
 print("Сейчас я поменяю направление движения мяча. ")
 my_ball.bounce()
 print("Теперь мяч движется: ", my_ball.direction)
+
+input()
+
+his_ball = Ball("зеленый","большой","вверх")
+print("Он только что создал мяч.")
+
+input()
+
+print("Размер его мяча: ", his_ball.size)
+print("цвет его мяча: ", his_ball.color)
+print("его мяч движется: ", his_ball.direction)
+
+input()
+
+print("Сейчас он поменяет направление движения мяча. ")
+my_ball.bounce()
+print("Теперь мяч движется: ", my_ball.direction)
