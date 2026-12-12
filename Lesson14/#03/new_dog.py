@@ -11,12 +11,16 @@ class Dog:
     def roll(self):
         print(self.name, "перекатывается!")
 
+    def bark(self):
+        print(self.name, "лает!")
+
 my_dog = Dog("Джек", 6, "Овчарка")
 print("Мою собаку зовут ",my_dog.name)
 print("Моей собаке ",my_dog.age," лет.")
 print("Порода моей собаки -",my_dog.breed)
 my_dog.sit()
 my_dog.roll()
+my_dog.bark()
 
 input()
 
@@ -26,3 +30,4 @@ print("Твоей собаке ",your_dog.age," лет.")
 print("Порода твоей собаки -",your_dog.breed)
 your_dog.sit()
 your_dog.roll()
+your_dog.bark()
