@@ -22,7 +22,7 @@ input()
 print("имя моей кошки: ", my_cat.name)
 print(" моей кошки: ", my_cat.age, "лет")
 print("цвет моей кошки: ", my_cat.color)
-print("моя кошка  движется: ", my_cat.action)
+print("моя кошка  делает: ", my_cat.action)
 
 input()
 
