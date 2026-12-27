@@ -6,7 +6,7 @@ pygame.display.set_caption("Майк с зонтиком")
 WHITE =(255, 255, 255)
 BLACK = (0, 0, 0)
 clock = pygame.time.Clock()
-umbrella_image = pygame.image.load("umbrella.png")
+umbrella_image = pygame.image.load("../#02/umbrella.png")
 
 class Mike():
     def __init__(self):
